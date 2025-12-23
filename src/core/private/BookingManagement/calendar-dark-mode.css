@@ -1,0 +1,147 @@
+/* React Big Calendar Dark Mode Styles */
+
+.dark .rbc-calendar {
+  background-color: hsl(var(--card));
+  color: hsl(var(--foreground));
+}
+
+.dark .rbc-header {
+  background-color: hsl(var(--card));
+  color: hsl(var(--foreground));
+  border-bottom: 1px solid hsl(var(--border));
+}
+
+.dark .rbc-header button {
+  color: hsl(var(--foreground));
+}
+
+.dark .rbc-header button:hover {
+  background-color: hsl(var(--accent));
+  color: hsl(var(--accent-foreground));
+}
+
+.dark .rbc-today {
+  background-color: hsl(var(--accent) / 0.3);
+}
+
+.dark .rbc-off-range-bg {
+  background-color: hsl(var(--muted) / 0.3);
+}
+
+.dark .rbc-time-slot {
+  border-top: 1px solid hsl(var(--border));
+}
+
+.dark .rbc-time-content {
+  border-top: 2px solid hsl(var(--border));
+}
+
+.dark .rbc-time-header-content {
+  border-left: 1px solid hsl(var(--border));
+}
+
+.dark .rbc-day-slot .rbc-time-slot {
+  border-top: 1px solid hsl(var(--border) / 0.5);
+}
+
+.dark .rbc-time-header-gutter {
+  background-color: hsl(var(--card));
+  border-right: 1px solid hsl(var(--border));
+}
+
+.dark .rbc-time-gutter {
+  background-color: hsl(var(--card));
+  border-right: 1px solid hsl(var(--border));
+}
+
+.dark .rbc-time-gutter .rbc-timeslot-group {
+  border-bottom: 1px solid hsl(var(--border) / 0.5);
+}
+
+.dark .rbc-day-bg {
+  border-right: 1px solid hsl(var(--border));
+}
+
+.dark .rbc-month-view {
+  border: 1px solid hsl(var(--border));
+}
+
+.dark .rbc-agenda-view {
+  border: 1px solid hsl(var(--border));
+}
+
+.dark .rbc-agenda-view table {
+  background-color: hsl(var(--card));
+  color: hsl(var(--foreground));
+}
+
+.dark .rbc-agenda-view table thead {
+  background-color: hsl(var(--muted));
+  color: hsl(var(--foreground));
+}
+
+.dark .rbc-agenda-view table tbody tr {
+  border-bottom: 1px solid hsl(var(--border));
+}
+
+.dark .rbc-agenda-view table tbody tr:hover {
+  background-color: hsl(var(--accent) / 0.3);
+}
+
+.dark .rbc-agenda-date-cell,
+.dark .rbc-agenda-time-cell {
+  color: hsl(var(--muted-foreground));
+}
+
+.dark .rbc-toolbar {
+  background-color: hsl(var(--card));
+  color: hsl(var(--foreground));
+}
+
+.dark .rbc-toolbar button {
+  color: hsl(var(--foreground));
+  background-color: transparent;
+  border: 1px solid hsl(var(--border));
+}
+
+.dark .rbc-toolbar button:hover {
+  background-color: hsl(var(--accent));
+  color: hsl(var(--accent-foreground));
+}
+
+.dark .rbc-toolbar button.rbc-active {
+  background-color: hsl(var(--primary));
+  color: hsl(var(--primary-foreground));
+  border-color: hsl(var(--primary));
+}
+
+.dark .rbc-toolbar-label {
+  color: hsl(var(--foreground));
+  font-weight: 600;
+}
+
+.dark .rbc-show-more {
+  background-color: hsl(var(--accent));
+  color: hsl(var(--accent-foreground));
+}
+
+.dark .rbc-event {
+  border: none;
+}
+
+.dark .rbc-event-label {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.dark .rbc-selected {
+  background-color: hsl(var(--primary) / 0.2);
+}
+
+.dark .rbc-slot-selection {
+  background-color: hsl(var(--primary) / 0.1);
+}
+
+.dark .rbc-current-time-indicator {
+  background-color: hsl(var(--primary));
+}
+

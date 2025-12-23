@@ -1,0 +1,1 @@
+import{l as n,r as t}from"./index-Cjj3dCAo.js";const d=()=>{const{data:e,isPending:r,isLoading:s}=n("api/building/get-all",{retry:1});return{branches:t.useMemo(()=>(e?.data||[]).map(a=>({value:Number(a.id),label:`${a.name}-${a.address}`})),[e]),branchLoading:s,branchPending:r}};export{d as u};
